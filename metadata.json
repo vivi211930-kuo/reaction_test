@@ -1,0 +1,6 @@
+{
+  "name": "反應力測試遊戲",
+  "description": "測試你的反應速度！等待螢幕變綠，然後以最快速度點擊或按下空白鍵。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
