@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 反應力測試遊戲 (Reaction Time Test Game)
 
-# Run and deploy your AI Studio app
+測試你的反應速度！等待螢幕變綠，然後以最快速度點擊或按下空白鍵。
 
-This contains everything you need to run your app locally.
+## 專案技術棧
 
-View your app in AI Studio: https://ai.studio/apps/4bb356db-029c-43d9-8803-ff6582a8b82c
+- React 19
+- Vite
+- Tailwind CSS
+- Lucide React
+- Motion (Framer Motion)
+- Recharts
 
-## Run Locally
+## 本地開發運行
 
-**Prerequisites:**  Node.js
+1. 安裝依賴套件：
+   ```bash
+   npm install
+   ```
 
+2. 啟動開發伺服器：
+   ```bash
+   npm run dev
+   ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+3. 構建正式環境版本：
+   ```bash
+   npm run build
+   ```
